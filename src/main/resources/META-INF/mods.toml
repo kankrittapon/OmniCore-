@@ -6,6 +6,7 @@ license="MIT"
 modId="omnicoreplus"
 version="${mod_version}"
 displayName="OmniCore+: RPG & Modpack Expansion"
+logoFile="icon.png"
 description='''
 OmniCore+ is the official RPG & Modpack expansion for OmniCore:
 - 🥷 13 RPG Status Effects (Shadow Veil with fall damage fix, Berserk, Titan Bastion, Phoenix Soul, Zephyr Feather, etc.)
