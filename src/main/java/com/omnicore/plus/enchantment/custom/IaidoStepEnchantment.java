@@ -16,6 +16,16 @@ public class IaidoStepEnchantment extends Enchantment {
     }
 
     @Override
+    public int getMinCost(int level) {
+        return 15 + (level - 1) * 12;
+    }
+
+    @Override
+    public int getMaxCost(int level) {
+        return this.getMinCost(level) + 30;
+    }
+
+    @Override
     public int getMaxLevel() {
         return 3;
     }

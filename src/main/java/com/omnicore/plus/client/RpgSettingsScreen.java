@@ -31,6 +31,9 @@ public class RpgSettingsScreen extends Screen {
 
     @Override
     public void onClose() {
+        try {
+            OmniPlusConfig.SPEC.save();
+        } catch (Throwable ignored) {}
         if (this.parentScreen != null && this.minecraft != null) {
             this.minecraft.setScreen(this.parentScreen);
         } else {
@@ -50,6 +53,7 @@ public class RpgSettingsScreen extends Screen {
                 btn -> {
                     boolean next = !OmniPlusConfig.INSTANCE.showMobCombatIndicators.get();
                     OmniPlusConfig.INSTANCE.showMobCombatIndicators.set(next);
+                    try { OmniPlusConfig.SPEC.save(); } catch (Throwable ignored) {}
                     btn.setMessage(Component.literal("Mob Combat Text: " + (next ? "§a[เปิด / ON]" : "§c[ปิด / OFF]")));
                 }
         ).bounds(centerX - 120, startY, 240, 20)
@@ -64,6 +68,7 @@ public class RpgSettingsScreen extends Screen {
                 btn -> {
                     boolean next = !OmniPlusConfig.INSTANCE.showPlayerBuffIndicators.get();
                     OmniPlusConfig.INSTANCE.showPlayerBuffIndicators.set(next);
+                    try { OmniPlusConfig.SPEC.save(); } catch (Throwable ignored) {}
                     btn.setMessage(Component.literal("Player Buffs (Action Bar): " + (next ? "§a[เปิด / ON]" : "§c[ปิด / OFF]")));
                 }
         ).bounds(centerX - 120, startY + 26, 240, 20)
@@ -79,6 +84,7 @@ public class RpgSettingsScreen extends Screen {
                     double current = OmniPlusConfig.INSTANCE.combatTextScale.get();
                     double next = (current >= 1.5) ? 0.8 : (current + 0.2);
                     OmniPlusConfig.INSTANCE.combatTextScale.set(next);
+                    try { OmniPlusConfig.SPEC.save(); } catch (Throwable ignored) {}
                     btn.setMessage(Component.literal("Combat Text Scale: §e" + String.format("%.1fx", next)));
                 }
         ).bounds(centerX - 120, startY + 52, 240, 20)
@@ -97,6 +103,7 @@ public class RpgSettingsScreen extends Screen {
                     OmniPlusConfig.INSTANCE.enableFlurryDance.set(next);
                     OmniPlusConfig.INSTANCE.enableColossalTremor.set(next);
                     OmniPlusConfig.INSTANCE.enablePiercingThrust.set(next);
+                    try { OmniPlusConfig.SPEC.save(); } catch (Throwable ignored) {}
                     btn.setMessage(Component.literal("Simply Swords Passives: " + (next ? "§a[เปิด / ON]" : "§c[ปิด / OFF]")));
                 }
         ).bounds(centerX - 120, startY + 78, 240, 20)

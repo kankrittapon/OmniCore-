@@ -14,6 +14,16 @@ public class PiercingThrustEnchantment extends Enchantment {
     }
 
     @Override
+    public int getMinCost(int level) {
+        return 12 + (level - 1) * 10;
+    }
+
+    @Override
+    public int getMaxCost(int level) {
+        return this.getMinCost(level) + 25;
+    }
+
+    @Override
     public int getMaxLevel() {
         return 3;
     }

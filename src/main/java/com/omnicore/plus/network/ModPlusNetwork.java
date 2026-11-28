@@ -23,6 +23,12 @@ public class ModPlusNetwork {
                 .decoder(CombatIndicatorPacket::decode)
                 .consumerMainThread(CombatIndicatorPacket::handle)
                 .add();
+
+        CHANNEL.messageBuilder(AirSwingSlashPacket.class, id++, NetworkDirection.PLAY_TO_SERVER)
+                .encoder(AirSwingSlashPacket::encode)
+                .decoder(AirSwingSlashPacket::decode)
+                .consumerMainThread(AirSwingSlashPacket::handle)
+                .add();
     }
 
     public static void sendToTracking(net.minecraft.world.entity.Entity entity, Object packet) {
