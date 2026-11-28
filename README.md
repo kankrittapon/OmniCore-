@@ -69,7 +69,7 @@ Dedicated combat mechanics tailored for *Simply Swords* weapon classes:
 ## 📥 Installation
 
 1. Install **Minecraft Forge 1.20.1** (v47.2.20 or newer).
-2. Download [`omnicore-plus-0.0.2-beta.jar`](https://github.com/kankrittapon/OmniCore-/releases/latest).
+2. Download [`omnicore-plus-0.0.1.jar`](https://github.com/kankrittapon/OmniCore-/releases/latest).
 3. Place the `.jar` inside your Minecraft `.minecraft/mods` folder.
 4. *(Optional but Recommended)* Install [OmniCore](https://github.com/kankrittapon/OmniCore) for server management, PvP duel toggles (`Alt+C`), and World Boss announcements.
 5. *(Optional)* Install **Simply Swords** and **Apotheosis** for maximum weapon and enchanting synergy.
