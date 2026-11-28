@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="omnicoreplus"
+version="${mod_version}"
+displayName="OmniCore+: RPG & Modpack Expansion"
+description='''
+OmniCore+ is the official RPG & Modpack expansion for OmniCore:
+- 🥷 13 RPG Status Effects (Shadow Veil with fall damage fix, Berserk, Titan Bastion, Phoenix Soul, Zephyr Feather, etc.)
+- ⚔️ 8 Core Custom Enchantments (Multislash, Shadow Edge, Bastion Spikes, Aerial Grace, Pyretic Core, Eagle's Eye, Tesla Coil, Bloodletter's Pact)
+- 🗡️ 5 Simply Swords Archetype Enchantments (Iaido Step, Soul Harvest, Flurry Dance, Colossal Tremor, Piercing Thrust)
+- 💥 Target-Bound Floating Combat Text: 3D Billboards for Critical Hits, Back Attacks, and Exposed Debuff over mobs
+- ⚙️ RPG Settings GUI with customizable toggles
+- 🔮 Apotheosis & Simply Swords Deep Synergy
+'''
+
+[[dependencies.omnicoreplus]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.omnicoreplus]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
