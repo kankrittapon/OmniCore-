@@ -1,0 +1,20 @@
+# Gradle files
+.gradle/
+build/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.vscode/
+
+# Minecraft runs
+run/
+
+# OS files
+.DS_Store
+Thumbs.db

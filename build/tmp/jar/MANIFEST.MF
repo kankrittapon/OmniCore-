@@ -1,9 +1,0 @@
-Manifest-Version: 1.0
-Specification-Title: omnicoreplus
-Specification-Vendor: OmniCore
-Specification-Version: 1
-Implementation-Title: omnicore
-Implementation-Version: 0.0.1-beta
-Implementation-Vendor: OmniCore
-Implementation-Timestamp: 2026-11-29T00:37:22+0700
-
