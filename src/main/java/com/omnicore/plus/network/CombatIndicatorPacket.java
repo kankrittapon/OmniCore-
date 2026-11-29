@@ -1,6 +1,5 @@
 package com.omnicore.plus.network;
 
-import com.omnicore.plus.client.FloatingCombatTextManager;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.DistExecutor;
@@ -52,7 +51,7 @@ public class CombatIndicatorPacket {
     public static void handle(CombatIndicatorPacket pkt, Supplier<NetworkEvent.Context> ctx) {
         ctx.get().enqueueWork(() -> {
             DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> {
-                FloatingCombatTextManager.spawnIndicator(pkt.x, pkt.y, pkt.z, pkt.text, pkt.color, pkt.scale);
+                com.omnicore.plus.client.OmniCorePlusClient.handleCombatIndicator(pkt.x, pkt.y, pkt.z, pkt.text, pkt.color, pkt.scale);
             });
         });
         ctx.get().setPacketHandled(true);
